@@ -1,0 +1,51 @@
+{
+  "law-government": [
+    {
+      "trend": "arrears",
+      "volume": 10000,
+      "bucket": "law-government",
+      "business_angle": "8th pay commission arrears - government employee salary news affecting private sector hiring expectations",
+      "fit": 8,
+      "keyword": "8th pay commission",
+      "pillar": "government-policies"
+    },
+    {
+      "trend": "up.gov.in",
+      "volume": 10000,
+      "bucket": "law-government",
+      "business_angle": "CM Kamal Yojana - government scheme, compliance and eligibility criteria for businesses",
+      "fit": 7,
+      "keyword": "up kamal yojana",
+      "pillar": "government-schemes"
+    },
+    {
+      "trend": "\u0c2a\u0c4d\u0c30\u0c27\u0c3e\u0c28 \u0c2e\u0c02\u0c24\u0c4d\u0c30\u0c3f \u0c15\u0c3f\u0c38\u0c3e\u0c28\u0c4d \u0c38\u0c2e\u0c4d\u0c2e\u0c3e\u0c28\u0c4d \u0c28\u0c3f\u0c27\u0c3f",
+      "volume": 10000,
+      "bucket": "law-government",
+      "business_angle": "PM Kisan scheme updates - relevant for agricultural businesses and rural finance",
+      "fit": 7,
+      "keyword": "pm kisan scheme",
+      "pillar": "government-schemes"
+    },
+    {
+      "trend": "voter",
+      "volume": 10000,
+      "bucket": "law-government",
+      "business_angle": "Electoral process and voter engagement - business perspective on consumer participation",
+      "fit": 5,
+      "keyword": "voter registration",
+      "pillar": "politics"
+    }
+  ],
+  "entertainment-games": [
+    {
+      "trend": "\u0c30\u0c4b\u0c1c\u0c3e \u0c38\u0c46\u0c32\u0c4d\u0c35\u0c2e\u0c23\u0c3f",
+      "volume": 10000,
+      "bucket": "entertainment-games",
+      "business_angle": "Entertainment industry economics - revenue, production budgets, digital rights",
+      "fit": 6,
+      "keyword": "telugu film industry",
+      "pillar": "entertainment"
+    }
+  ]
+}
