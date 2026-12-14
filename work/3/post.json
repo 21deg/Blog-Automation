@@ -41,14 +41,14 @@
   },
   {
    "heading": "How should a farm business plan around PM Kisan?",
-   "body_markdown": "Once enrolled, treat PM Kisan as committed cash. Build it into your monthly forecast as ₹500 of predictable income.\n\n**Smart uses for the payment:**\n\n- **Repay informal debt** — Every rupee off a 24% loan is a win\n- **Buy seasonal inputs** — Reserve it for seeds and fertilizer when planting\n- **Stock repairs** — Keep Rs 1,000–1,500 as emergency cash for tools\n\n**Stack it with other schemes:** You may also qualify for PM Fasal Bima Yojana (crop insurance), Soil Health Cards (free testing), or PMAY-AIBP (loan interest subsidy). At 21DEGREES, we audit farms to find unclaimed government benefits — many businesses leave ₹20,000+ annually on the table because they do not know about stacked schemes.\n\nKeep your records current. If you change banks or move, update your Gram Panchayat immediately — many lose payments due to mismatched records."
+   "body_markdown": "Once enrolled, treat PM Kisan as committed cash. Build it into your monthly forecast as ₹500 of predictable income.\n\n**Smart uses for the payment:**\n\n- **Repay informal debt** — Every rupee off a 24% loan is a win (read our guide on [strategic debt management](https://21degrees.in/strategic-debt-vs-bad-debt-priyas-playbook-for-healthy-business-leveraging/))\n- **Buy seasonal inputs** — Reserve it for seeds and fertilizer when planting\n- **Stock repairs** — Keep Rs 1,000–1,500 as emergency cash for tools\n\n**Stack it with other schemes:** You may also qualify for PM Fasal Bima Yojana (crop insurance), Soil Health Cards (free testing), or PMAY-AIBP (loan interest subsidy). At [21DEGREES](https://21degrees.in/), we audit farms to find unclaimed government benefits — many businesses leave ₹20,000+ annually on the table because they do not know about stacked schemes. Our [account advisory services](https://21degrees.in/accounts/) help you coordinate all government support.\n\nKeep your records current. If you change banks or move, update your Gram Panchayat immediately — many lose payments due to mismatched records."
   },
   {
    "heading": "Where do you get help with PM Kisan?",
    "body_markdown": "Free assistance available:\n\n1. **Gram Panchayat** — Check if you are listed and register if missing\n2. **Common Service Centre (CSC)** — Free registration and updates (find at csc.gov.in)\n3. **PM Kisan portal** — pmkisan.gov.in to check status\n4. **Your bank** — Verify Aadhaar linking\n\n**Important:** Registration is free. Do not pay agents claiming they can \"speed up\" your application — that is a scam."
   }
  ],
- "bottom_line": "PM Kisan is reliable quarterly cash for small and marginal farms — Rs 6,000 a year from the government with no middlemen. The barrier is not eligibility; it is paperwork. Most eligible farmers are locked out simply because their land record is outdated or Aadhaar is not linked. Spend 30 minutes now to verify your status at pmkisan.gov.in and update any missing details. At 21DEGREES, we have helped farms track and claim ₹2–5 lakh in total government support by properly documenting PM Kisan alongside other schemes.",
+ "bottom_line": "PM Kisan is reliable quarterly cash for small and marginal farms — Rs 6,000 a year from the government with no middlemen. The barrier is not eligibility; it is paperwork. Most eligible farmers are locked out simply because their land record is outdated or Aadhaar is not linked. Spend 30 minutes now to verify your status at pmkisan.gov.in and update any missing details. At [21DEGREES](https://21degrees.in/), we have helped farms track and claim ₹2–5 lakh in total government support by properly documenting PM Kisan alongside other schemes like crop insurance and [farm loans with government backing](https://21degrees.in/accounts/).",
  "faqs": [
   {
    "question": "How much money does PM Kisan give to farmers?",
@@ -78,11 +78,15 @@
  "inline_images": [
   {
    "after_heading": "What exactly is the PM Kisan Scheme?",
-   "alt": "Indian farmer in rural field checking PM Kisan payment status on mobile phone"
+   "alt": "Indian farmer in rural field checking PM Kisan payment status on mobile phone",
+   "caption": "Farmers check PM Kisan payments directly through mobile apps or bank transfers",
+   "prompt": "Indian farmer in rural agricultural field checking phone for PM Kisan payment notification, holding Aadhaar card, warm natural light, documentary photography"
   },
   {
    "after_heading": "How does the land ownership rule work?",
-   "alt": "Land revenue documents, Aadhaar card, and eligibility checklist on table"
+   "alt": "Land revenue documents, Aadhaar card, and eligibility checklist on table",
+   "caption": "Verify land records and Aadhaar linking to ensure PM Kisan eligibility",
+   "prompt": "Land revenue documents, Aadhaar card, bank passbook, and PM Kisan checklist arranged on wooden table, natural daylight, administrative documents flat lay photography"
   }
  ],
  "ps": "Many eligible farmers are still missing payments because their land records are outdated or Aadhaar is not linked to their bank account. Take 30 minutes now to verify your status at pmkisan.gov.in and update any missing details. That one step will unlock years of steady government support.",
